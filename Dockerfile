@@ -6,7 +6,7 @@
 # smaller and multi-arch (override BASE_PLATFORM at build time for a native arm64 build,
 # and remove `platform: linux/amd64` from compose.yml).
 ARG BASE_PLATFORM=linux/amd64
-FROM --platform=${BASE_PLATFORM} ghcr.io/dhis2-chap/chapkit-r-inla:latest@sha256:5773ecdfee901d0da595590a3fd85c83452c86c5df7cbfe7ee0709e690525e5f
+FROM --platform=${BASE_PLATFORM} ghcr.io/dhis2-chap/chapkit-r-inla:latest@sha256:5bb0bdc9d8e2d29a54fa6ba79b7af5c3881031d2e5f49b109b923439bc9d8c02
 # FROM --platform=${BASE_PLATFORM} ghcr.io/dhis2-chap/chapkit-r:latest
 
 # chapkit-py runs as root; matches chapkit-r / chapkit-r-inla.
